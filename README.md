@@ -1,4 +1,4 @@
-![Jay Woo — Internal AI and food data tools](./profile-header.svg)
+![Jay Woo — Internal AI and food data tools](./profile-header.svg?v=orbit2)
 
 **우재민 · Jay Woo**  
 사내 AI 비서와 식품 데이터 도구를 만들고 운영합니다.
